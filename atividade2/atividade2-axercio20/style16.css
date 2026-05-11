@@ -1,0 +1,21 @@
+body{
+    font-family: Arial;
+}
+ 
+.botao{
+    padding: 10px 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+ 
+/* Cresce ao passar o mouse */
+.botao:hover{
+    transform: scale(1.2);
+}
+ 
+/* Muda de cor ao clicar */
+.botao:active{
+    background-color: red;
+    color: white;
+}
+ 

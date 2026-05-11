@@ -1,0 +1,11 @@
+quadrado{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: 0.5s;
+}
+ 
+.quadrado:hover{
+    width: 150px;
+    height: 150px;
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Modal</title>
+<link rel="stylesheet" href="style18.css">
+</head>
+<body>
+ 
+<button onclick="abrirModal()">Abrir Modal</button>
+ 
+<div id="modal" class="modal">
+    <div class="conteudo">
+        <p>Esta é uma janela Modal</p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+ 
+<script>
+function abrirModal(){
+    document.getElementById("modal").style.display = "block";
+}
+ 
+function fecharModal(){
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+ 
+</body>
+</html>
+ 
